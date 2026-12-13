@@ -1,0 +1,15 @@
+# Only explicitly listed source and documentation belong in this public repo.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/RUNBOOK.md
+!/cloud.py
+!/setup_cloud.py
+!/test_cloud.py
+!/render.py
+!/worker.sh
+!/io_gcs.py
+!/lifecycle.json
+!/demo/
+!/demo/scene.py
